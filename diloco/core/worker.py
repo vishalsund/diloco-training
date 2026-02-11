@@ -12,7 +12,7 @@ import torch.nn as nn
 from torch.utils.data import DataLoader
 from copy import deepcopy
 
-from .types import WorkerState, WorkerMetrics
+from .types import WorkerState, WorkerMetrics   
 from ..config import WorkerConfig, InnerOptimizerConfig
 from ..utils.distributed import clip_grad_norm
 
